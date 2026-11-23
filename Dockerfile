@@ -5,6 +5,7 @@ WORKDIR /var/www
 RUN mkdir -p /usr/share/man/man1 /usr/share/man/man7
 
 # Install packages and PHP-extensions
+
 RUN apt-get -q update \
 && DEBIAN_FRONTEND=noninteractive apt-get -yq --no-install-recommends install \
     file libfreetype6 libjpeg62-turbo libpng16-16 libx11-6 libxpm4 gnupg \
